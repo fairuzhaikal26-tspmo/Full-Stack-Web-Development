@@ -1,0 +1,37 @@
+<html>
+    <head>
+        <title>Paparan Nama</title>
+    </head>
+    <style>
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+        }
+        .center{
+            text-align:center;
+        }
+    </style>
+    <body>
+        <h1 class="center">Selamat Datang</h1>
+        <h2 class="center">Fairuz Haikal bin Haffez!</h2>
+        <br>
+        <hr>
+        <div class="center">
+        <p>Using javascript :</p>
+        <input type="text" id="input">
+        <button onclick="NameInput()">Click</button>
+        <p>Output : </p>
+        <h1 id="Salutation"></h1>
+        <h2 id="Output"></h2>
+        </div>
+    </body>
+    <script>
+        function NameInput(){
+            var welcome = document.getElementById("Salutation");
+            var output = document.getElementById("Output");
+
+            welcome.innerHTML = "Selamat Datang <br>";
+            output.innerHTML = document.getElementById("input").value;
+            output.innerHTML += "!";
+        }
+    </script>
+</html>
